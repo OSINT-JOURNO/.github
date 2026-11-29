@@ -38,7 +38,7 @@ to solve, CTFs and live talks. **[Play it at expo.osintjourno.com](https://expo.
 
 ### Country guides
 
-Public records, open data and tools for investigating one country, with every link checked and dated.
+Public records, open data and tools for investigating one country, with every link checked and dated. Browse them all on the **[OSINT Globe](https://ghongha007.github.io/osint-globe/)**: pick a country, get its sources.
 
 [India](https://github.com/Ghongha007/india-osint) · [China](https://github.com/Ghongha007/china-osint) ·
 [United States](https://github.com/Ghongha007/usa-osint) · [Russia](https://github.com/Ghongha007/russia-osint) ·
